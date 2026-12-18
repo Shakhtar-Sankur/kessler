@@ -1,0 +1,828 @@
+{
+ "summary": {
+  "date": "2026-12-18",
+  "start": "2026-12-18T11:36:00Z",
+  "source": "CelesTrak active satellites",
+  "hours": 24.0,
+  "dmax_km": 5.0,
+  "objects": 16957,
+  "objects_by_kind": {
+   "starlink": 11143,
+   "payload": 5814,
+   "rocket body": 0,
+   "debris": 0,
+   "unknown": 0
+  },
+  "approaches": 34155,
+  "below_1km": 916,
+  "below_200m": 43,
+  "starlink_starlink": 21908,
+  "starlink_other": 9896,
+  "neither_starlink": 2351,
+  "docked_or_colocated_pairs": 105,
+  "gpu": false,
+  "seconds": 125.9
+ },
+ "closest": [
+  {
+   "a": {
+    "name": "STARLINK-4768",
+    "norad": 53806,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "TOMORROW-S2",
+    "norad": 60485,
+    "kind": "payload"
+   },
+   "tca": "2026-12-19T09:38:07Z",
+   "miss_m": 43.8,
+   "vrel_km_s": 8.042,
+   "worst_case_pc_10m": 0.009611463047263092
+  },
+  {
+   "a": {
+    "name": "STARLINK-31200",
+    "norad": 58862,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-31397",
+    "norad": 59540,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T05:04:00Z",
+   "miss_m": 44.1,
+   "vrel_km_s": 7.671,
+   "worst_case_pc_10m": 0.007664275429432449
+  },
+  {
+   "a": {
+    "name": "FALCONSAT-10",
+    "norad": 58291,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-30899",
+    "norad": 58420,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T05:53:32Z",
+   "miss_m": 44.4,
+   "vrel_km_s": 14.344,
+   "worst_case_pc_10m": 0.01354464391901651
+  },
+  {
+   "a": {
+    "name": "HAWK-7A",
+    "norad": 56191,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-38427",
+    "norad": 101204,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T13:45:11Z",
+   "miss_m": 45.9,
+   "vrel_km_s": 14.871,
+   "worst_case_pc_10m": 0.016172514322031355
+  },
+  {
+   "a": {
+    "name": "2025-108F",
+    "norad": 64092,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-36976",
+    "norad": 68066,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T03:40:48Z",
+   "miss_m": 69.8,
+   "vrel_km_s": 11.107,
+   "worst_case_pc_10m": 0.004292110655591935
+  },
+  {
+   "a": {
+    "name": "STARLINK-33661",
+    "norad": 63646,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36502",
+    "norad": 67627,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T14:17:07Z",
+   "miss_m": 74.4,
+   "vrel_km_s": 9.601,
+   "worst_case_pc_10m": 0.002761377031502233
+  },
+  {
+   "a": {
+    "name": "ASTROCAST-0401",
+    "norad": 55110,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-35014",
+    "norad": 65429,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T01:49:32Z",
+   "miss_m": 76.5,
+   "vrel_km_s": 12.072,
+   "worst_case_pc_10m": 0.0033685153887593926
+  },
+  {
+   "a": {
+    "name": "TROLL",
+    "norad": 62658,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-37816",
+    "norad": 69478,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T15:49:25Z",
+   "miss_m": 77.1,
+   "vrel_km_s": 7.743,
+   "worst_case_pc_10m": 0.004096503600789178
+  },
+  {
+   "a": {
+    "name": "STARLINK-31397",
+    "norad": 59540,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-34192",
+    "norad": 64014,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T07:36:43Z",
+   "miss_m": 79.5,
+   "vrel_km_s": 1.316,
+   "worst_case_pc_10m": 0.002667404915776942
+  },
+  {
+   "a": {
+    "name": "STARLINK-3772",
+    "norad": 52290,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36976",
+    "norad": 68066,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T23:03:46Z",
+   "miss_m": 96.2,
+   "vrel_km_s": 7.188,
+   "worst_case_pc_10m": 0.0024393613992949935
+  },
+  {
+   "a": {
+    "name": "VSP RF C1",
+    "norad": 59136,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-32800",
+    "norad": 62743,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T11:54:32Z",
+   "miss_m": 99.1,
+   "vrel_km_s": 13.518,
+   "worst_case_pc_10m": 0.002467204142207238
+  },
+  {
+   "a": {
+    "name": "KOSEN-1",
+    "norad": 49402,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-31819",
+    "norad": 59738,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T03:32:58Z",
+   "miss_m": 109.2,
+   "vrel_km_s": 7.14,
+   "worst_case_pc_10m": 0.005951533839462387
+  },
+  {
+   "a": {
+    "name": "STARLINK-4218",
+    "norad": 53025,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "ASTROCAST-0401",
+    "norad": 55110,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T13:38:51Z",
+   "miss_m": 113.2,
+   "vrel_km_s": 13.882,
+   "worst_case_pc_10m": 0.0026903031806702156
+  },
+  {
+   "a": {
+    "name": "TRITON-1",
+    "norad": 39427,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "QPS-SAR-20 (WADATSUMI-II)",
+    "norad": 101257,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T16:11:02Z",
+   "miss_m": 113.8,
+   "vrel_km_s": 10.449,
+   "worst_case_pc_10m": 0.002578789099361508
+  },
+  {
+   "a": {
+    "name": "STARLINK-5480",
+    "norad": 55664,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36203",
+    "norad": 67214,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T12:28:18Z",
+   "miss_m": 115.8,
+   "vrel_km_s": 0.85,
+   "worst_case_pc_10m": 0.0024251273688306384
+  },
+  {
+   "a": {
+    "name": "STARLINK-31170",
+    "norad": 58801,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "TANAGER-2",
+    "norad": 100886,
+    "kind": "payload"
+   },
+   "tca": "2026-12-19T07:37:38Z",
+   "miss_m": 121.3,
+   "vrel_km_s": 9.633,
+   "worst_case_pc_10m": 0.0012535589652964382
+  },
+  {
+   "a": {
+    "name": "BLUEBON",
+    "norad": 62688,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-36960",
+    "norad": 68225,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T15:30:54Z",
+   "miss_m": 124.7,
+   "vrel_km_s": 14.622,
+   "worst_case_pc_10m": 0.0027148881746933504
+  },
+  {
+   "a": {
+    "name": "2023-072F",
+    "norad": 56748,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-37665",
+    "norad": 69238,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T14:39:27Z",
+   "miss_m": 128.5,
+   "vrel_km_s": 11.635,
+   "worst_case_pc_10m": 0.002584962564865369
+  },
+  {
+   "a": {
+    "name": "STARLINK-30956",
+    "norad": 58481,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36556",
+    "norad": 67642,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T09:11:13Z",
+   "miss_m": 135.8,
+   "vrel_km_s": 7.897,
+   "worst_case_pc_10m": 0.0018057621802247859
+  },
+  {
+   "a": {
+    "name": "WISDOM A",
+    "norad": 66688,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "GYEONGGISAT-2A",
+    "norad": 100950,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T22:54:01Z",
+   "miss_m": 138.5,
+   "vrel_km_s": 0.264,
+   "worst_case_pc_10m": 0.0008689433378379211
+  },
+  {
+   "a": {
+    "name": "FLOCK 4G-5",
+    "norad": 62663,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-34876",
+    "norad": 65400,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T19:52:52Z",
+   "miss_m": 138.6,
+   "vrel_km_s": 14.347,
+   "worst_case_pc_10m": 0.0013801244893792875
+  },
+  {
+   "a": {
+    "name": "HULIANWANG DIGUI-138",
+    "norad": 67436,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "HULIANWANG DIGUI-187",
+    "norad": 100356,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T21:55:45Z",
+   "miss_m": 144.2,
+   "vrel_km_s": 7.859,
+   "worst_case_pc_10m": 0.0006892890703144633
+  },
+  {
+   "a": {
+    "name": "STARLINK-33653",
+    "norad": 63380,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-37703",
+    "norad": 100418,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T06:19:40Z",
+   "miss_m": 144.4,
+   "vrel_km_s": 7.705,
+   "worst_case_pc_10m": 0.004155903455672468
+  },
+  {
+   "a": {
+    "name": "STARLINK-4535",
+    "norad": 53392,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-11242 [DTC]",
+    "norad": 60903,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T02:56:56Z",
+   "miss_m": 148.0,
+   "vrel_km_s": 8.64,
+   "worst_case_pc_10m": 0.0006738643958583828
+  },
+  {
+   "a": {
+    "name": "HYPERFIELD-1A",
+    "norad": 60562,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-37267",
+    "norad": 68745,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T00:09:39Z",
+   "miss_m": 148.9,
+   "vrel_km_s": 14.304,
+   "worst_case_pc_10m": 0.0020438976363736146
+  },
+  {
+   "a": {
+    "name": "DONGPO 08",
+    "norad": 54686,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-32723",
+    "norad": 62449,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T23:33:56Z",
+   "miss_m": 153.2,
+   "vrel_km_s": 10.494,
+   "worst_case_pc_10m": 0.0006923213035688346
+  },
+  {
+   "a": {
+    "name": "STARLINK-3333",
+    "norad": 50805,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-5644",
+    "norad": 55369,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T02:22:18Z",
+   "miss_m": 153.8,
+   "vrel_km_s": 10.98,
+   "worst_case_pc_10m": 0.0016133557432950081
+  },
+  {
+   "a": {
+    "name": "HERMES-6",
+    "norad": 63489,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "COSMOS 2608",
+    "norad": 67682,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T22:52:57Z",
+   "miss_m": 154.3,
+   "vrel_km_s": 14.689,
+   "worst_case_pc_10m": 0.001276767378440224
+  },
+  {
+   "a": {
+    "name": "STARLINK-6196",
+    "norad": 56487,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-38317",
+    "norad": 100458,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T23:40:57Z",
+   "miss_m": 157.2,
+   "vrel_km_s": 10.434,
+   "worst_case_pc_10m": 0.0010579976088736576
+  },
+  {
+   "a": {
+    "name": "STARLINK-32481",
+    "norad": 62320,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-35862",
+    "norad": 66628,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T01:56:19Z",
+   "miss_m": 159.9,
+   "vrel_km_s": 4.712,
+   "worst_case_pc_10m": 0.0009347558453289771
+  },
+  {
+   "a": {
+    "name": "FLOCK 4G-5",
+    "norad": 62663,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-37868",
+    "norad": 69334,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T02:15:05Z",
+   "miss_m": 170.6,
+   "vrel_km_s": 6.973,
+   "worst_case_pc_10m": 0.0007417435989517431
+  },
+  {
+   "a": {
+    "name": "STARLINK-4768",
+    "norad": 53806,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36286",
+    "norad": 69162,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T12:38:59Z",
+   "miss_m": 170.8,
+   "vrel_km_s": 2.085,
+   "worst_case_pc_10m": 0.0013054732822030766
+  },
+  {
+   "a": {
+    "name": "LUDI TANCE 1-01B (L-SAR 01B)",
+    "norad": 51822,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "TANLUOZHE-1 OBJECT D",
+    "norad": 101333,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T14:01:26Z",
+   "miss_m": 175.1,
+   "vrel_km_s": 14.969,
+   "worst_case_pc_10m": 0.0011600024086298039
+  },
+  {
+   "a": {
+    "name": "SPAWAR-CAL-OR",
+    "norad": 43778,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-36908",
+    "norad": 67945,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T07:41:04Z",
+   "miss_m": 179.0,
+   "vrel_km_s": 7.17,
+   "worst_case_pc_10m": 0.0014045681408263108
+  },
+  {
+   "a": {
+    "name": "STARLINK-4624",
+    "norad": 53684,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-34631",
+    "norad": 64855,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T04:17:48Z",
+   "miss_m": 179.4,
+   "vrel_km_s": 2.939,
+   "worst_case_pc_10m": 0.0026755187445062258
+  },
+  {
+   "a": {
+    "name": "ASTROCAST-0402",
+    "norad": 55109,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-38309",
+    "norad": 100381,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T05:33:21Z",
+   "miss_m": 179.4,
+   "vrel_km_s": 12.853,
+   "worst_case_pc_10m": 0.0015434490012167276
+  },
+  {
+   "a": {
+    "name": "STARLINK-30291",
+    "norad": 57856,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-38305",
+    "norad": 100372,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T20:00:51Z",
+   "miss_m": 181.8,
+   "vrel_km_s": 14.648,
+   "worst_case_pc_10m": 0.0012178197501406017
+  },
+  {
+   "a": {
+    "name": "STARLINK-30473",
+    "norad": 57893,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36860",
+    "norad": 67935,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T00:33:14Z",
+   "miss_m": 184.8,
+   "vrel_km_s": 9.152,
+   "worst_case_pc_10m": 0.0005008055953024548
+  },
+  {
+   "a": {
+    "name": "STARLINK-4678",
+    "norad": 53780,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-34417",
+    "norad": 64617,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T07:46:16Z",
+   "miss_m": 186.1,
+   "vrel_km_s": 2.139,
+   "worst_case_pc_10m": 0.0003573689102125941
+  },
+  {
+   "a": {
+    "name": "2023-091H",
+    "norad": 57173,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-36265",
+    "norad": 67208,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T16:23:37Z",
+   "miss_m": 196.9,
+   "vrel_km_s": 12.832,
+   "worst_case_pc_10m": 0.0009995648982852494
+  },
+  {
+   "a": {
+    "name": "STARLINK-2112",
+    "norad": 47391,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "RASSVET-3 28",
+    "norad": 100094,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T12:37:58Z",
+   "miss_m": 197.5,
+   "vrel_km_s": 11.983,
+   "worst_case_pc_10m": 0.0004858695292753654
+  },
+  {
+   "a": {
+    "name": "STARLINK-32392",
+    "norad": 61214,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-37428",
+    "norad": 69184,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T21:27:30Z",
+   "miss_m": 198.6,
+   "vrel_km_s": 2.071,
+   "worst_case_pc_10m": 0.0026812695976010954
+  },
+  {
+   "a": {
+    "name": "STARLINK-31256",
+    "norad": 59161,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36539",
+    "norad": 67446,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T11:14:19Z",
+   "miss_m": 199.9,
+   "vrel_km_s": 7.906,
+   "worst_case_pc_10m": 0.0018974952441948903
+  },
+  {
+   "a": {
+    "name": "STARLINK-32208",
+    "norad": 60598,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-35714",
+    "norad": 66214,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T01:55:09Z",
+   "miss_m": 202.2,
+   "vrel_km_s": 7.688,
+   "worst_case_pc_10m": 0.0004802683818602546
+  },
+  {
+   "a": {
+    "name": "HULIANWANG JISHU SHIYAN 6B",
+    "norad": 63429,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "FLOCK 4J-16",
+    "norad": 101290,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T23:54:52Z",
+   "miss_m": 203.4,
+   "vrel_km_s": 13.126,
+   "worst_case_pc_10m": 0.0009646412060742525
+  },
+  {
+   "a": {
+    "name": "STARLINK-1231",
+    "norad": 45212,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "2023-085Y",
+    "norad": 57026,
+    "kind": "payload"
+   },
+   "tca": "2026-12-19T07:24:45Z",
+   "miss_m": 210.0,
+   "vrel_km_s": 6.138,
+   "worst_case_pc_10m": 0.0019932049972515783
+  },
+  {
+   "a": {
+    "name": "SUOMI-100",
+    "norad": 43804,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "STARLINK-36906",
+    "norad": 68036,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T15:26:40Z",
+   "miss_m": 210.7,
+   "vrel_km_s": 12.661,
+   "worst_case_pc_10m": 0.0015333453520909282
+  },
+  {
+   "a": {
+    "name": "HULIANWANG DIGUI-138",
+    "norad": 67436,
+    "kind": "payload"
+   },
+   "b": {
+    "name": "HULIANWANG DIGUI-187",
+    "norad": 100356,
+    "kind": "payload"
+   },
+   "tca": "2026-12-18T20:07:30Z",
+   "miss_m": 211.0,
+   "vrel_km_s": 7.859,
+   "worst_case_pc_10m": 0.0005879600869510782
+  },
+  {
+   "a": {
+    "name": "STARLINK-30291",
+    "norad": 57856,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-36672",
+    "norad": 68674,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-18T21:42:33Z",
+   "miss_m": 220.8,
+   "vrel_km_s": 14.761,
+   "worst_case_pc_10m": 0.0006978601047051657
+  },
+  {
+   "a": {
+    "name": "STARLINK-4174",
+    "norad": 53276,
+    "kind": "starlink"
+   },
+   "b": {
+    "name": "STARLINK-37774",
+    "norad": 100417,
+    "kind": "starlink"
+   },
+   "tca": "2026-12-19T09:36:41Z",
+   "miss_m": 227.1,
+   "vrel_km_s": 6.813,
+   "worst_case_pc_10m": 0.0017612151829603457
+  }
+ ]
+}
