@@ -1,4 +1,8 @@
+<img src="assets/banner.jpg" alt="kessler: an independent check on the traffic in orbit, 53 of 53 NASA CARA test cases matched" width="100%">
+
 # kessler
+
+By **[Sankur Kundu](https://shakhtar-sankur.github.io)** · **[Live page](https://shakhtar-sankur.github.io/kessler/)**
 
 An independent, open-source space-traffic auditor. **Live: [shakhtar-sankur.github.io/kessler](https://shakhtar-sankur.github.io/kessler/)**, updated every day.
 
